@@ -1,0 +1,23 @@
+column,min_allowed,max_allowed,description,observed_min,observed_max
+Diabetes_binary,0,1,"Target: 0 = no diabetes, 1 = prediabetes or diabetes",0.0,1.0
+HighBP,0,1,"High blood pressure (0 = no, 1 = yes)",0.0,1.0
+HighChol,0,1,"High cholesterol (0 = no, 1 = yes)",0.0,1.0
+CholCheck,0,1,"Cholesterol check in last 5 years (0 = no, 1 = yes)",0.0,1.0
+BMI,12,98,Body Mass Index,12.0,98.0
+Smoker,0,1,"Smoked at least 100 cigarettes in lifetime (0 = no, 1 = yes)",0.0,1.0
+Stroke,0,1,"Ever told you had a stroke (0 = no, 1 = yes)",0.0,1.0
+HeartDiseaseorAttack,0,1,"Coronary heart disease or heart attack (0 = no, 1 = yes)",0.0,1.0
+PhysActivity,0,1,"Physical activity in past 30 days, not job (0 = no, 1 = yes)",0.0,1.0
+Fruits,0,1,"Eats fruit 1+ times per day (0 = no, 1 = yes)",0.0,1.0
+Veggies,0,1,"Eats vegetables 1+ times per day (0 = no, 1 = yes)",0.0,1.0
+HvyAlcoholConsump,0,1,"Heavy drinker (0 = no, 1 = yes)",0.0,1.0
+AnyHealthcare,0,1,"Has any health coverage (0 = no, 1 = yes)",0.0,1.0
+NoDocbcCost,0,1,"Could not see doctor because of cost in past 12 months (0 = no, 1 = yes)",0.0,1.0
+GenHlth,1,5,General health (1 = excellent ... 5 = poor),1.0,5.0
+MentHlth,0,30,Days of poor mental health in past 30 days,0.0,30.0
+PhysHlth,0,30,Days of poor physical health in past 30 days,0.0,30.0
+DiffWalk,0,1,"Serious difficulty walking or climbing stairs (0 = no, 1 = yes)",0.0,1.0
+Sex,0,1,"Sex (0 = female, 1 = male)",0.0,1.0
+Age,1,13,"Age bucket (1 = 18-24, 2 = 25-29, ... 13 = 80+)",1.0,13.0
+Education,1,6,Education level (1 = never attended ... 6 = college graduate),1.0,6.0
+Income,1,8,Income scale (1 = < $10k ... 8 = $75k+),1.0,8.0
